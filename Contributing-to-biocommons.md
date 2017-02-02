@@ -1,22 +1,22 @@
-_**Contributions of bug reports, code patches, and documentation are welcome! Thank you in advance!**_
-
-This page describes conventions used by most biocommons projects to standardize package setup, layout, configuration, installation, tagging, testing, building, and deploying.  
-
 topics:
 branching and branch naming
 issues
 tox testing
 travis
-python 3
 
 
+
+
+_**Contributions of bug reports, code patches, and documentation are welcome! Thank you in advance!**_
+
+This page describes conventions used by most biocommons projects to standardize package development and deployment. 
 
 # The aspiration
 
 All biocommons projects have these general aspirations:
 
 * python 2.7 and 3.5 supported for all packages (currently, all packages are in Python)
-* all packages have substantial unit tests
+* all packages have substantial unit tests, for both Python versions
 * package version is determined solely by repo tag, automatically
 * standard development and deployment operations are fully automated
 * ci testing (currently at travis-ci), with deployment to pypi automatically on successful testing
@@ -28,13 +28,23 @@ Some biocommons projects do not yet meet these aspriations (particularly the hgv
 # Developer quick start
 
 ```
-hg clone git@github.com:biocommons/package.git
+git clone git@github.com:biocommons/package.git
 cd package
 make devready
 source venv/bin/activate
+# (code away)
+make test
+# (more coding)
+make tox
+git commit -a -m "closes #123: fix documentation bug"
 ```
 
 You will now have a virtual environment (`./venv`) with prerequisites installed.  You may begin coding immediately.
+
+
+
+
+
 
 # Makefile Commands
 
