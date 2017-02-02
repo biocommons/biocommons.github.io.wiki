@@ -1,12 +1,28 @@
 _**Contributions of bug reports, code patches, and documentation are welcome! Thank you in advance!**_
 
-This page describes conventions used by most biocommons projects to standardize package setup, layout, configuration, installation, tagging, testing, building, and deploying. 
+This page describes conventions used by most biocommons projects to standardize package setup, layout, configuration, installation, tagging, testing, building, and deploying.  
 
 topics:
 branching and branch naming
 issues
 tox testing
 travis
+python 3
+
+
+
+# The aspiration
+
+All biocommons projects have these general aspirations:
+
+* python 2.7 and 3.5 supported for all packages (currently, all packages are in Python)
+* all packages have substantial unit tests
+* package version is determined solely by repo tag, automatically
+* standard development and deployment operations are fully automated
+* ci testing (currently at travis-ci), with deployment to pypi automatically on successful testing
+* docs at readthedocs
+
+Some biocommons projects do not yet meet these aspriations (particularly the hgvs pacakge), but will attain them shortly.
 
 
 # Developer quick start
