@@ -3,7 +3,9 @@ branching and branch naming
 issues
 tox testing
 travis
-
+test tags: quick, (none), net
+vcr
+docker
 
 
 
