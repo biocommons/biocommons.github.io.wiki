@@ -2,8 +2,6 @@
 
 The biocommons is an [autonomous collective](https://youtu.be/ZtYU87QNjPw?t=60) that builds and shares open source tools for bioinformatics, mostly written in Python.
 
-
-
 # Packages
 
 * hgvs
